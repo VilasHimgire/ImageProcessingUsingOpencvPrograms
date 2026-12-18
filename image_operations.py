@@ -4,6 +4,18 @@ import numpy as np
 image_read = cv2.imread('input_image.jpeg') # Read the input image
 
 # --------------------------------------------------------
+# Resize Image
+# --------------------------------------------------------
+
+resized_image = cv2.resize(image_read, (100, 100))
+
+cv2.imshow('Original Image', image_read)
+cv2.imshow('Resized Image', resized_image)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+
+
+# --------------------------------------------------------
 # To Rotate image by 90 degrees clockwise
 # --------------------------------------------------------
 
@@ -33,3 +45,5 @@ cropped_image = image_read[y1:y2, x1:x2] # Crop the image using array slicing
 cv2.imshow('Cropped Image', cropped_image) # Display the cropped image
 cv2.waitKey(0)
 cv2.destroyAllWindows() # Close all OpenCV windows
+
+
